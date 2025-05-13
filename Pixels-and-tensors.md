@@ -23,7 +23,7 @@ We can stack the image planes on the top of each other and see them as bunch of 
 
 For 1280x720 planar RGB picture, tensor shape is `[3, 720, 1280]'`. \
 An easy way to understand is "there are 3 separate channels, 720 rows each, 1280 pixels components in every row". \
-The `R` component of the very 1st pixel is exactly `1280x720` array elements away from `G` component of the same very first pixel.
+The `R` component of the very 1st pixel is exactly `720x1280` array elements away from `G` component of the same very first pixel.
 
 Hope that helps !
 
