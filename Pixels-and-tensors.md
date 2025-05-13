@@ -1,4 +1,4 @@
-Hello world.
+Hello world!
 
 In this short article let's take a look on common pixel formats as they are handled by codecs and tensors as they are consumed by NN.
 
@@ -13,13 +13,17 @@ As shown by matplotlib, packed RGB is your normal picture:
 
 ![output_packed](https://github.com/user-attachments/assets/a8112b8a-e896-4a50-8ac1-4d5eb75dd545)
 
-Because every single pixel is stored in memory contiguously and tensor is dense (no empty spaces), a tensor shape for your 1280x720 RGB picture will be `[720, 1280, 3]`. You may think of it as "720 rows are stored one after another; 1280 pixels in every row; 3 components in every pixel".
+Because every single pixel is stored in memory contiguously and tensor is dense (no empty spaces), a tensor shape for 1280x720 RGB picture will be `[720, 1280, 3]`.\
+You may think of it as "720 rows are stored one after another; 1280 pixels in every row; 3 components in every pixel".
 
-However, matplotlib can't render planar RGB, but we can see the planes stacked as series of RGB images
+With regards to planar RGB, it's quite similar. However, matplotlib can't render it out of the box. \
+We can stack the image planes on the top of each other and see them as bunch of B&W images.
 
 ![output](https://github.com/user-attachments/assets/db769d7b-6133-4e56-a114-bad31a0fe93a)
 
-For 1280x720 planar RGB picture, tensor shape will be `[3, 720, 1280]'`. An easy way to understand is "there are 3 separate black-and-white channels, 720 rows each, 1280 pixels components in every row". So the R component of the very 1st pixel is exactly `1280x720` array elements away from B component of the same very first pixel.
+For 1280x720 planar RGB picture, tensor shape will be `[3, 720, 1280]'`. \
+An easy way to understand is "there are 3 separate channels, 720 rows each, 1280 pixels components in every row". \
+The `R` component of the very 1st pixel is exactly `1280x720` array elements away from `G` component of the same very first pixel.
 
 Hope that helps !
 
