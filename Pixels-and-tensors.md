@@ -13,6 +13,9 @@ As shown by matplotlib, packed RGB is your normal picture:
 
 ![output_packed](https://github.com/user-attachments/assets/a8112b8a-e896-4a50-8ac1-4d5eb75dd545)
 
+Because pixel is stored in memory contiguously, a tensor shape for your 1280x720 RGB picture will be `[720, 1280, 3]`.\
+You may think of it as "720 rows are stored one after another; 1280 pixels in every row; 3 components in every pixel".
+
 However, matplotlib can't render planar RGB, but we can see the planes stacked as series of RGB images
 
 ![output](https://github.com/user-attachments/assets/db769d7b-6133-4e56-a114-bad31a0fe93a)
