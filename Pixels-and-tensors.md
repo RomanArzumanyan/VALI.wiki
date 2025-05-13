@@ -2,7 +2,7 @@ Hello world!
 
 In this short article let's take a look on common pixel formats as they are handled by codecs and tensors as they are consumed by NN.
 
-### What your NN would like to take
+### What your nn would like to accept
 Most probably, a RGB picture. Why so? Because it's dense tensor (multi-dimensional array). \
 Easy to get with PIL, OpenCV and many other libs, easy to visualise. \
 Without delving too deep into data joggling abyss, it's safe to say there are 2 kinds of RGB pictures:
@@ -27,7 +27,7 @@ The `R` component of the very 1st pixel is exactly `720x1280` array elements awa
 
 Hope that helps !
 
-### What your Codec likes to return
+### What your codec would like to return
 Most probably, it's an image in one of multiple YUV sampling formats like
 * `YUV420`
 * `YUV422`
