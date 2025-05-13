@@ -53,7 +53,4 @@ Note the resolution difference between them.
 ### Quick conclusion
 
 As you may see, once you stop thinking of picture as of visual image, it just becomes a multi-dimensional array. \
-So what's the point of this whole topic ? It's quite simple. There's no particular need to pass RGB images to your NN. You can give it `YUV444` and do the color conversion within the network itself.
-
-Less data read / write operations are done, so your inference will run faster. \
-Details of this will be disclosed in another topic.
+So what's the point of this whole topic ? It's quite simple. There's no particular need to pass RGB images to your NN. You can give it `YUV444` and do the color conversion within the network itself. Details will be disclosed in another topic.
