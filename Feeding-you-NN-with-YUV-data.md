@@ -1,7 +1,7 @@
 ### More YUV and RGB goodness
 Hello world,
 
-We have discovered that `YUV444` and Planar RGB are basically interchangeable. \
+[Here](https://github.com/RomanArzumanyan/VALI/wiki/Pixels-and-tensors) we have discovered that `YUV444` and Planar RGB are basically interchangeable. \
 A logical next step would be to pass `YUV444` image into the NN. \
 However, most NN are trained on RGB data so there's a chance of performance regression if fed with `YUV444`. \
 And we don't want to re-train our NN. We just don't. 
