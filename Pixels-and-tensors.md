@@ -5,9 +5,9 @@ In this short article let's take a look on common pixel formats as they are hand
 ### What your NN would like to take
 Most probably, it's an RGB picture. Why so? Because it's dense tensor (multi-dimensional array). \
 Easy to get with PIL, OpenCV and many other libs, easy to visualise. \
-Without delving too deep into data joggling abyss, it's safe to say that there are 2 kinds of RGB pictures:
+Without delving too deep into data joggling abyss, it's safe to say there are 2 kinds of RGB pictures:
 * Packed (interleaved) RGB. R, G and B components of each pixel are adjacent in memory.
-* Planar RGB. All R components are adjacent to each other, so do G and B components.
+* Planar RGB. All R components are adjacent to each other, so are G and B components.
 
 As shown by matplotlib, packed RGB is your normal picture:
 
