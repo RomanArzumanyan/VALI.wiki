@@ -35,6 +35,6 @@ A good place to start is this [Wikipedia article](https://en.wikipedia.org/wiki/
 Because of chroma subsampling, only `YUV444` can be presented as tensor.
 It's shape is exactly same as that of planar RGB. For 1280x720 picture it is `[3, 720, 1280]'`. The only difference is instead of red, green and blue components, luma (Y) and chroma (U, V) components will be stored.
 
-`YUV420` picture of same resolution can be represented as 2 tensors. First of shape `[1, 720, 1280]` and second `[2, 360, 640]`.\
-`NV12` will be a bit different: `[1, 720, 1280]` plus `[360, 640, 2]` because chroma values are interleaved.\
-`YUV422` may be represented as `[1, 720, 1280]` plus `[2, 720, 640]` since width is full, while height is decimated by factor of two.
+`YUV420` picture of same resolution can be represented as 2 tensors: `[1, 720, 1280]` + `[2, 360, 640]`.\
+`NV12` will be a bit different: `[1, 720, 1280]` + `[360, 640, 2]` because UV values are interleaved.\
+`YUV422` may be represented as `[1, 720, 1280]` + `[2, 720, 640]` since height is full and width is decimated by two.
