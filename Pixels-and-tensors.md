@@ -23,9 +23,14 @@ For 1280x720 planar RGB picture, tensor shape will be `[3, 720, 1280]'`. An easy
 
 Hope that helps !
 
-### What your Codec likes to give
-Most probably, it's YUV420 or NV12. Why so? Because of human vision peculiarities. \
-That's quite a story to tell, so let's just take it for granted. Most videos are encoded in YUV420. \
-NV12 is the same story, the only difference is the way U and V values are put in memory.
+### What your Codec likes to return
+Most probably, it's an image in one of multiple YUV sampling formats like
+* `YUV420`
+* `YUV422`
+* `YUV444`
+* `NV12`
 
-What does `YUV420` and `NV12` even mean ? Let's find out.
+A good place to start is this [Wikipedia article](https://en.wikipedia.org/wiki/Chroma_subsampling)
+
+Because of chroma subsampling, only `YUV444` can be presented as tensor.
+It's shape is exactly same as that of planar RGB. For 1280x720 picture it is `[3, 720, 1280]'`. The only difference is instead of red, green and blue components, luma (Y) and chroma (U, V) components will be stored.
