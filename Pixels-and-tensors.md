@@ -43,7 +43,7 @@ It's shape is exactly same as that of planar RGB. For 1280x720 picture it is `[3
 `NV12` is a bit different: `[1, 720, 1280]` + `[360, 640, 2]` because UV values are interleaved.\
 `YUV422` may be represented as `[1, 720, 1280]` + `[2, 720, 640]` since height is full and width is decimated by two.
 
-To give you a visual example, these are YUV420 picture planes\
+To give you a visual example, these are YUV420 picture planes shown as B&W images \
 ![y_plane](https://github.com/user-attachments/assets/561edffc-edd3-4c78-b94e-3ba7366c43f3) \
 ![u_plane_yuv420](https://github.com/user-attachments/assets/1501b1d3-4bfc-404f-8575-755cb952787a) \
 ![v_plane_yuv420](https://github.com/user-attachments/assets/d7635aaa-be66-4561-9649-c5796c313123) \
