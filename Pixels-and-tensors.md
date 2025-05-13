@@ -38,3 +38,18 @@ It's shape is exactly same as that of planar RGB. For 1280x720 picture it is `[3
 `YUV420` picture of same resolution can be represented as 2 tensors: `[1, 720, 1280]` + `[2, 360, 640]`.\
 `NV12` will be a bit different: `[1, 720, 1280]` + `[360, 640, 2]` because UV values are interleaved.\
 `YUV422` may be represented as `[1, 720, 1280]` + `[2, 720, 640]` since height is full and width is decimated by two.
+
+To give you a visual example, these are YUV420 picture planes\
+![y_plane](https://github.com/user-attachments/assets/561edffc-edd3-4c78-b94e-3ba7366c43f3) \
+![u_plane_yuv420](https://github.com/user-attachments/assets/1501b1d3-4bfc-404f-8575-755cb952787a) \
+![v_plane_yuv420](https://github.com/user-attachments/assets/d7635aaa-be66-4561-9649-c5796c313123) \
+
+Note the resolution difference between them.
+
+### Quick conclusion
+
+As you may see, once you stop thinking of picture as of visual image, it just becomes a multi-dimensional array. \
+So what's the point of this whole topic ? It's quite simple. There's no particular need to pass RGB images to your NN. You can give it `YUV444` and do the color conversion within the network itself.
+
+Less data read / write operations will be done, so your inference will run faster. \
+Details of this will be disclosed in another topic.
