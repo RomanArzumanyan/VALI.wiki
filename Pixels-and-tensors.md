@@ -27,3 +27,5 @@ Hope that helps !
 Most probably, it's YUV420 or NV12. Why so? Because of human vision peculiarities. \
 That's quite a story to tell, so let's just take it for granted. Most videos are encoded in YUV420. \
 NV12 is the same story, the only difference is the way U and V values are put in memory.
+
+What does `YUV420` and `NV12` even mean ? Let's find out.
