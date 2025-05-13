@@ -2,8 +2,8 @@ Hello world.
 
 In this short article let's take a look on common pixel formats as they are handled by codecs and tensors as they are consumed by NN.
 
-### What your NN would like to take as input
-Most probably, it's an RGB picture. Why so ? Because it's dense tensor (multi-dimensional array). \
+### What your NN would like to take
+Most probably, it's an RGB picture. Why so? Because it's dense tensor (multi-dimensional array). \
 Easy to get with PIL, OpenCV and many other libs, easy to visualise. \
 Without delving too deep into data joggling abyss, it's safe to say that there are 2 kinds of RGB pictures:
 * Packed (interleaved) RGB. R, G and B components of each pixel are adjacent in memory.
@@ -17,4 +17,7 @@ However, matplotlib can't render planar RGB, but we can see the planes stacked a
 
 ![output](https://github.com/user-attachments/assets/db769d7b-6133-4e56-a114-bad31a0fe93a)
 
-
+### What your Codec likes to give
+Most probably, it's YUV420 or NV12. Why so? Because of human vision peculiarities. \
+That's quite a story to tell, so let's just take it for granted. Most videos are encoded in YUV420. \
+NV12 is the same story, the only difference is the way U and V values are put in memory.
