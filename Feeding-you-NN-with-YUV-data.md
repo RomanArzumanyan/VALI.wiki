@@ -23,10 +23,12 @@ Long story short, we need to multiply our `YUV` 3-component vector on matrix fol
 This can be done with the help of `MatMul` operator. \
 We will also need to normalize to the `[0.0; 1.0] range which can be done by simply dividing the conversion matrix over `255.0` scalar and clip to fall within the desired range. Latest operation is supported by `Clip` operator.
 
-Our simplistic colorspace conversion NN may look like this:
-
+Our simple colorspace conversion NN may look like this:
  
 ![yuv444_to_rgb_opset21 onnx_20250513_164630](https://github.com/user-attachments/assets/5a8a13af-93be-47c8-99a0-64741b7e11c7)
 
-
+`3x50176` input tensor is our reshaped 224x224 `YUV444` picture. Indeed, one may reshape `[3,224,224]` to `[3,50176]`. \
+Little `3x3` matrix is the colorspace conversion coefficients matrix.
+`Clip` node just clamps everything to `[0.0; 1.0]` range. \
+It's as simple as that.
 
