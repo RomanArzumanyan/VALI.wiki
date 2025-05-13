@@ -20,7 +20,7 @@ Ready? Let's go:
 For the sake of simplicity, we will assume that input conversion will be done using SDTV BT.470 conversion parameters. \
 Please take a look at this [Wikipedia article](https://en.wikipedia.org/wiki/Y%E2%80%B2UV) for more information. \
 Long story short, we need to multiply our `YUV` 3-component vector on matrix following this formula: \
-![image](https://github.com/user-attachments/assets/4b22842f-1ea3-4a9e-9c49-d4865bd2935c)
+![matmul](https://github.com/user-attachments/assets/6e00c050-a2c4-48c8-943c-430fb4f4322c)
 
 This can be done with the help of `MatMul` operator. \
 We will also need to normalize to the `[0.0; 1.0]` range which can be done by dividing the conversion matrix over `255.0`. \
