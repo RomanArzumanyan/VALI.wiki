@@ -36,8 +36,8 @@ Most probably, it's an image in one of multiple YUV sampling formats like
 
 A good place to start is this [Wikipedia article](https://en.wikipedia.org/wiki/Chroma_subsampling)
 
-Because of chroma subsampling, only `YUV444` can be presented as tensor.
-It's shape is exactly same as that of planar RGB. For 1280x720 picture it is `[3, 720, 1280]'`. The only difference is instead of red, green and blue components, luma (Y) and chroma (U, V) components are stored.
+Because of chroma subsampling, only `YUV444` can be presented as a single tensor.
+It's shape is exactly same as that of planar RGB. For 1280x720 picture it is `[3, 720, 1280]'`. The only difference is instead of `R`, `G` and `B` components, luma (`Y`) and chroma (`U`, `V`) components are there.
 
 `YUV420` picture of same resolution can be represented as 2 tensors: `[1, 720, 1280]` + `[2, 360, 640]`.\
 `NV12` is a bit different: `[1, 720, 1280]` + `[360, 640, 2]` because UV values are interleaved.\
