@@ -3,7 +3,7 @@ Hello world.
 In this short article let's take a look on common pixel formats as they are handled by codecs and tensors as they are consumed by NN.
 
 ### What your NN would like to take
-Most probably, it's an RGB picture. Why so? Because it's dense tensor (multi-dimensional array). \
+Most probably, a RGB picture. Why so? Because it's dense tensor (multi-dimensional array). \
 Easy to get with PIL, OpenCV and many other libs, easy to visualise. \
 Without delving too deep into data joggling abyss, it's safe to say there are 2 kinds of RGB pictures:
 * Packed (interleaved) RGB. R, G and B components of each pixel are adjacent in memory.
